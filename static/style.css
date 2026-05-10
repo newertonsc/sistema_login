@@ -1,0 +1,17 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1;
+}
+
+.card {
+    margin-top: 40px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
